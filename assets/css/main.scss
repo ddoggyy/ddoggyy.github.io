@@ -1,0 +1,27 @@
+---
+---
+@charset "utf-8";
+@import "minimal-mistakes/skins/dark";
+@import "minimal-mistakes";
+
+body, h1, h2, h3, h4, h5, h6, .page__meta, .archive__item-title, .greedy-nav, .toc, .author__name, .author__bio, .btn, .page__footer, .pagination--pager, input {
+  font-family: "Pretendard Variable", Pretendard, -apple-system, "Malgun Gothic", sans-serif;
+}
+body { word-break: keep-all; overflow-wrap: break-word; }
+.page__content { font-size: 17px; line-height: 1.8; }
+.page__content h2 { margin-top: 2.4em; padding-bottom: .4em; }
+.page__content h3 { margin-top: 1.8em; }
+.page__content table { display: table; width: 100%; font-size: 15px; }
+@media (max-width: 600px) { .page__content table { display: block; overflow-x: auto; } }
+.page__content pre.highlight, div.highlighter-rouge { font-size: 15px; }
+.archive__item-title a, .archive__item-title { text-decoration: none; }
+.archive__item-title { font-size: 1.15em; margin-top: .6em; }
+.archive__item-excerpt { font-size: 15px; }
+.list__item { padding-bottom: .9em; margin-bottom: .9em; border-bottom: 1px solid $border-color; }
+.list__item .page__meta { margin-bottom: .3em; }
+.toc .nav__title { font-size: 14px; }
+.toc__menu a { font-size: 13px; }
+.greedy-nav { font-size: 16px; }
+.theme-toggle { margin-left: .5rem; padding: .4rem; border: 0; background: none; color: inherit; cursor: pointer; line-height: 0; }
+.theme-toggle svg { width: 20px; height: 20px; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; }
+.theme-toggle .moon { display: none; }

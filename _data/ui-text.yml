@@ -1,0 +1,37 @@
+ko: &ko
+  skip_links: 바로가기
+  skip_primary_nav: 메뉴로 이동
+  skip_content: 본문으로 이동
+  skip_footer: 푸터로 이동
+  page: 페이지
+  pagination_previous: 이전
+  pagination_next: 다음
+  breadcrumb_home_label: Home
+  breadcrumb_separator: /
+  menu_label: 메뉴
+  search_label: 검색
+  toc_label: 목차
+  ext_link_label: 링크
+  less_than: 최대
+  minute_read: 분
+  share_on_label: 공유하기
+  meta_label:
+  tags_label: "태그:"
+  categories_label: "카테고리:"
+  date_label: "작성:"
+  comments_label: 댓글
+  more_label: 더 보기
+  related_label: 다른 글
+  follow_label:
+  feed_label: RSS
+  powered_by: Powered by
+  website_label: 웹사이트
+  email_label: 이메일
+  recent_posts: 최근 글
+  undefined_wpm: 읽기 속도가 정의되지 않았습니다
+  back_to_top: 맨 위로
+  search_placeholder_text: 검색어를 입력하세요
+  search_algolia_no_results: 결과 없음
+  results_found: 개 글
+ko-KR:
+  <<: *ko

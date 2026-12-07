@@ -1,0 +1,35 @@
+remote_theme: "mmistakes/minimal-mistakes@4.26.2"
+minimal_mistakes_skin: dark
+locale: ko-KR
+title: 이상민 개발 블로그
+name: 이상민
+description: 백엔드 / 인프라 공부 기록
+url: https://ddoggyy.github.io
+repository: ddoggyy/ddoggyy.github.io
+search: true
+timezone: Asia/Seoul
+permalink: /:title/
+paginate: 10
+paginate_path: /page:num/
+author:
+  name: 이상민
+  avatar: https://avatars.githubusercontent.com/u/202035029?v=4
+  bio: 백엔드 / 인프라 공부 기록
+  links:
+    - { label: GitHub, icon: "fab fa-fw fa-github", url: "https://github.com/ddoggyy" }
+footer:
+  links:
+    - { label: GitHub, icon: "fab fa-fw fa-github", url: "https://github.com/ddoggyy" }
+include: [_pages]
+exclude: [README.md]
+markdown: kramdown
+highlighter: rouge
+plugins: [jekyll-paginate, jekyll-sitemap, jekyll-feed, jekyll-include-cache, jekyll-remote-theme]
+category_archive: { type: liquid, path: /categories/ }
+tag_archive: { type: liquid, path: /tags/ }
+defaults:
+  - scope: { path: "", type: posts }
+    values: { layout: single, author_profile: true, read_time: false, show_date: true, related: true, toc: true, toc_sticky: true, toc_label: 목차 }
+  - scope: { path: _pages }
+    values: { layout: single, author_profile: true }
+date_format: "%Y-%m-%d"
