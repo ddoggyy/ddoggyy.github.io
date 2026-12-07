@@ -24,7 +24,7 @@ include: [_pages]
 exclude: [README.md]
 markdown: kramdown
 highlighter: rouge
-plugins: [jekyll-paginate, jekyll-sitemap, jekyll-feed, jekyll-include-cache, jekyll-remote-theme]
+plugins: [jekyll-paginate, jekyll-sitemap, jekyll-include-cache, jekyll-remote-theme]
 category_archive: { type: liquid, path: /categories/ }
 tag_archive: { type: liquid, path: /tags/ }
 defaults:
@@ -33,3 +33,5 @@ defaults:
   - scope: { path: _pages }
     values: { layout: single, author_profile: true }
 date_format: "%Y-%m-%d"
+atom_feed:
+  hide: true
